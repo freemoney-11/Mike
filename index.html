@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DMWIN – Play Smart. Win Big.</title>
+
+<meta name="description" content="DMWIN is a premium online gaming platform with 24/7 withdrawals, secure payments and exciting bonuses.">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{
+background:#020617;
+color:#fff;
+overflow-x:hidden;
+}
+
+/* ===== Animated Background ===== */
+.bg{
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at 20% 20%,#00f0ff22,transparent 40%),
+radial-gradient(circle at 80% 80%,#00ff8822,transparent 40%),
+linear-gradient(120deg,#000,#020b2e,#000);
+animation:bgMove 20s infinite alternate;
+z-index:-2;
+}
+@keyframes bgMove{
+0%{filter:hue-rotate(0deg)}
+100%{filter:hue-rotate(40deg)}
+}
+
+/* ===== Sections ===== */
+section{padding:90px 10%}
+h2{font-size:38px;margin-bottom:25px}
+p{color:#cfd8ff;line-height:1.8}
+
+/* ===== Hero ===== */
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+.hero h1{
+font-size:56px;
+background:linear-gradient(90deg,#00f0ff,#00ff88);
+-webkit-background-clip:text;
+color:transparent;
+animation:glowText 3s infinite alternate;
+}
+@keyframes glowText{
+from{text-shadow:0 0 10px #00f0ff55}
+to{text-shadow:0 0 30px #00ffcc}
+}
+.hero p{margin:22px 0;font-size:18px}
+
+/* ===== Buttons ===== */
+.btn{
+padding:15px 36px;
+margin:12px;
+border-radius:50px;
+border:none;
+cursor:pointer;
+font-size:16px;
+color:#fff;
+background:linear-gradient(90deg,#00f0ff,#00ff88);
+box-shadow:0 0 25px #00f0ff88;
+transition:.3s;
+position:relative;
+overflow:hidden;
+}
+.btn:hover{
+transform:translateY(-6px) scale(1.03);
+box-shadow:0 0 45px #00ffcc;
+}
+.btn:active{transform:scale(0.95)}
+
+/* ===== Glass Card ===== */
+.glass{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(18px);
+border-radius:22px;
+padding:32px;
+border:1px solid rgba(255,255,255,0.15);
+transition:.4s;
+}
+.glass:hover{
+transform:translateY(-10px);
+box-shadow:0 0 40px #00f0ff55;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+/* ===== Reviews ===== */
+.reviews{
+overflow:hidden;
+}
+.track{
+display:flex;
+gap:25px;
+animation:scroll 28s linear infinite;
+}
+.review{
+min-width:320px;
+}
+@keyframes scroll{
+0%{transform:translateX(0)}
+100%{transform:translateX(-50%)}
+}
+
+/* ===== Footer ===== */
+footer{
+background:#000814;
+padding:45px 10%;
+text-align:center;
+}
+footer p{font-size:14px;color:#aaa}
+
+/* ===== Responsive ===== */
+@media(max-width:768px){
+.hero h1{font-size:40px}
+section{padding:70px 6%}
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<!-- Sound -->
+<audio id="clickSound" src="https://assets.mixkit.co/sfx/preview/mixkit-select-click-1109.mp3"></audio>
+
+<script>
+function playSound(){
+document.getElementById("clickSound").play();
+}
+</script>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+<h1>DMWIN – Play Smart. Win Big.</h1>
+<p>A Trusted & Premium Online Gaming Platform</p>
+
+<a href="https://www.dmwin15.com/#/register?invitationCode=583522131503" target="_blank">
+<button class="btn" onclick="playSound()">Register Now</button>
+</a>
+
+<a href="https://t.me/dmwinpredictionguru" target="_blank">
+<button class="btn" onclick="playSound()">Join Telegram</button>
+</a>
+
+<a href="https://t.me/dmwindaisey" target="_blank">
+<button class="btn" onclick="playSound()">Get Free Hack</button>
+</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section>
+<h2>About DMWIN</h2>
+<div class="glass">
+<p>
+DMWIN is a next-generation online gaming platform built for speed, trust and performance.
+With instant 24/7 withdrawals, secure systems and multiple bonus programs,
+DMWIN delivers a smooth and reliable gaming experience for both new and professional players.
+</p>
+</div>
+</section>
+
+<!-- BONUSES -->
+<section>
+<h2>Exciting Bonuses at DMWIN</h2>
+<div class="grid">
+<div class="glass"><h3>Deposit Bonus</h3><p>Increase your balance instantly and play more with extra value.</p></div>
+<div class="glass"><h3>Loss Bonus</h3><p>Player-friendly support system to keep you in the game.</p></div>
+<div class="glass"><h3>Regular Rewards</h3><p>Consistent promotions, events and exclusive offers.</p></div>
+</div>
+</section>
+
+<!-- WHY -->
+<section>
+<h2>Why Choose DMWIN</h2>
+<div class="grid">
+<div class="glass">⚡ 24/7 Instant Withdrawals</div>
+<div class="glass">🔐 Fast & Secure Payments</div>
+<div class="glass">🎯 Multiple Bonus Programs</div>
+<div class="glass">✅ Trusted Gaming Platform</div>
+</div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews">
+<h2>What Our Users Say</h2>
+<div class="track">
+<div class="glass review">⭐⭐⭐⭐⭐<br><b>Rahul Sharma</b><br>“Fast withdrawals, smooth interface and excellent support. Best platform I’ve used.”</div>
+<div class="glass review">⭐⭐⭐⭐⭐<br><b>Aman Verma</b><br>“Bonuses are genuine and credited instantly. Highly recommended.”</div>
+<div class="glass review">⭐⭐⭐⭐⭐<br><b>Neha Singh</b><br>“Very secure and easy to use. Withdrawals are truly instant.”</div>
+<div class="glass review">⭐⭐⭐⭐⭐<br><b>Vikas Patel</b><br>“Professional platform with real trust. DMWIN stands out.”</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<h3>DMWIN</h3>
+<p>
+For entertainment purposes only. Play responsibly.<br>
+© 2025 DMWIN. All Rights Reserved.
+</p>
+</footer>
+
+</body>
+</html>
